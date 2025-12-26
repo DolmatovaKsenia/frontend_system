@@ -1,0 +1,26 @@
+.main-page {
+  margin-left: 250px;
+  min-height: 100vh;
+  padding: 20px;
+  background-color: white;
+  box-sizing: border-box;
+}
+
+.main-header {
+  margin-bottom: 40px;
+  background-color: white;
+  border-radius: 8px;
+}
+
+.main-title {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.section-description {
+  color: black;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
